@@ -23,7 +23,7 @@
 
 ## 🗡️ Addons para WoW 3.3.5a
 
-24 addons en español. Cada página explica sus funciones, comandos y licencia. **Las descargas se irán publicando pronto.**
+28 addons en español. Cada página explica sus funciones, comandos y licencia. **Las descargas se irán publicando pronto.**
 
 ### ⚔️ Banda y combate
 
@@ -46,6 +46,7 @@
 | [**Arsenal BiS**](https://github.com/kiljaiden/ArsenalBiS) | Tu equipo ideal por clase, especialización y fase: qué llevas, qué te falta y dónde cae. |
 | [**Casa de Subastas**](https://github.com/kiljaiden/CasaDeSubastas) | Casa de subastas moderna, con categorías, filtros, favoritos, escaneo completo y precios propios. |
 | [**Pathwatch Boss Loot**](https://github.com/kiljaiden/PathwatchBossLoot) | Diario de botín de jefes: 82 instancias, mapa con jefes, filtros, lista de deseos y modelos 3D. |
+| [**Raid Roll Remix**](https://github.com/kiljaiden/RaidRollRemix) | Reparto de botín: dados, reservas, GDKP y consejo, con fallos automáticos. De Crok y Don Arequipa. |
 
 ### 🏰 Comunidad y hermandad
 
@@ -55,6 +56,9 @@
 | [**Wargames Buscador de Bandas**](https://github.com/kiljaiden/WargamesBuscadorBandas) | Lee los anuncios de banda del chat, te dice si encajas, avisa y sigue tus solicitudes. |
 | [**Wargames Reglas**](https://github.com/kiljaiden/WargamesReglas) | Guarda las reglas de tu banda y lánzalas con un botón, con ventana «He leído y acepto». |
 | [**Registro de Hermandad**](https://github.com/kiljaiden/RegistroDeHermandad) | Gestión de hermandad con Guild Points: bandas, subastas, eventos, tienda, miembros y reclutamiento. |
+| [**Eternal Reapers**](https://github.com/kiljaiden/EternalReapers) | Suite de la hermandad Eternal Reapers: moneda propia, botín, misiones, banco y reclutamiento. |
+| [**El Tártaro Suite**](https://github.com/kiljaiden/ElTartaroSuite) | Suite de la hermandad El Tártaro: óbolos, convocatorias, botín, revisión de banda y legendarios. |
+| [**Reapers Aniversario**](https://github.com/kiljaiden/ReapersAniversario) | Minijuegos para celebrar el aniversario de tu hermandad: torneo, carrera, póker, lápidas y más. |
 
 ### 🗺️ Mundo y misiones
 
@@ -73,8 +77,6 @@
 | [**Pathwatch Media**](https://github.com/kiljaiden/PathwatchMedia) | Estudio de sonido e imagen para tus addons: letras, barras, fondos, bordes, alertas y voces en español. |
 | [**Pathwatch Traductor**](https://github.com/kiljaiden/PathwatchTraductor) | Traduce el chat de WoW al español sin internet: inglés, portugués, francés, alemán, italiano y ruso. De 1.12 a Retail. |
 | [**Pathwatch Addon Control Panel**](https://github.com/kiljaiden/PathwatchAddonControlPanel) | Gestor de addons dentro del juego: conjuntos, dependencias, rendimiento y buscador del addon culpable. De 1.12 a Retail. |
-
-**Próximamente:** Raid Roll Remix, Eternal Reapers, El Tártaro Suite, Reapers Aniversario.
 
 ## 🌐 Aplicaciones web
 
