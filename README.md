@@ -16,6 +16,8 @@
 <p align="center">
   <a href="https://www.youtube.com/@Comunidad-Wargames"><img src="https://img.shields.io/badge/YouTube-Comunidad_Wargames-C4161C?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://kiljaiden.github.io/wargames-web/"><img src="https://img.shields.io/badge/ONDA-Abrir-1F6FEB?style=for-the-badge" alt="ONDA"></a>
+  <a href="https://kiljaiden.github.io/wargames-web/index2"><img src="https://img.shields.io/badge/Cinema_Wargames-Abrir-1F6FEB?style=for-the-badge" alt="Cinema Wargames"></a>
+  <a href="https://kiljaiden.github.io/wargames-web/index3"><img src="https://img.shields.io/badge/Radio_Azeroth-Abrir-1F6FEB?style=for-the-badge" alt="Radio Azeroth"></a>
   <a href="https://kiljaiden.github.io/ArchivoCero/"><img src="https://img.shields.io/badge/Archivo_Cero-Jugar-2EA043?style=for-the-badge" alt="Archivo Cero"></a>
 </p>
 
@@ -78,7 +80,9 @@
 | Proyecto | Qué es |
 |---|---|
 | [**Archivo Cero**](https://github.com/kiljaiden/ArchivoCero) | Juego de investigación para aprender álgebra: 6 áreas, 30 casos y pistas cuando te equivocas. |
-| [**ONDA**](https://github.com/kiljaiden/wargames-web) | Sala para ver videos en grupo: el anfitrión controla la reproducción y todos aparecen en cámara. |
+| [**ONDA**](https://kiljaiden.github.io/wargames-web/) | Sala para ver videos en grupo: el anfitrión controla la reproducción y todos aparecen en cámara. |
+| [**Cinema Wargames**](https://kiljaiden.github.io/wargames-web/index2) | Cine en grupo con los videos de tu PC: salas con código, conversión de formatos, subtítulos y chat. |
+| [**Radio Azeroth**](https://kiljaiden.github.io/wargames-web/index3) | Tu propia radio en vivo: cabina de DJ, mezclador, peticiones de los oyentes y chat. |
 
 ## 🎬 Historias de Azeroth
 
