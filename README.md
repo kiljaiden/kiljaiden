@@ -21,10 +21,51 @@
 
 ## 🗡️ Addons para WoW 3.3.5a
 
+17 addons en español. Cada página explica sus funciones, comandos y licencia. **Las descargas se irán publicando pronto.**
+
+### ⚔️ Banda y combate
+
 | Addon | Qué hace |
 |---|---|
-| [**RaiderPoints**](https://github.com/kiljaiden/RaiderPoints) | Puntúa tu rendimiento en banda, con rangos y clasificación. Se sincroniza entre jugadores, sin servidor. |
-| [**Campañas de Guerra**](https://github.com/kiljaiden/Campanasdeguerrra) | JcJ en mundo abierto: 58 frentes por conquistar, rangos y temporizadores de campos de batalla. |
+| [**Centinela Suite**](https://github.com/kiljaiden/CentinelaSuite) | Avisos de jefes, interfaz completa, marcos de banda y medidor. Cada pieza se puede usar por separado. |
+| [**Wargames Dominion**](https://github.com/kiljaiden/WargamesDominion) | Dirige tu banda paso a paso: planes por jefe, turnos, relevos, grupos, botín y diario automático. |
+| [**Wargames Medidor**](https://github.com/kiljaiden/WargamesMedidor) | Medidor de daño, sanación y absorciones, con más de 50 modos, autopsia de muertes y récords. |
+| [**Wargames Plater**](https://github.com/kiljaiden/WargamesPlater) | Placas de nombre: auras, lanzamientos, amenaza, colores por PNJ y hechizo, scripts y diseñador visual. |
+| [**Wargames Rotation Helper**](https://github.com/kiljaiden/WargamesRotationHelper) | Te aconseja el siguiente hechizo en todas las clases, con alertas de activación y editor de rotaciones. |
+| [**Wargames Cooldown Manager**](https://github.com/kiljaiden/WargamesCooldownManager) | Gestor de reutilizaciones: habilidades, beneficios, procs y objetos en un bloque con skins. |
+| [**Wargames Pally Power**](https://github.com/kiljaiden/WargamesPallyPower) | Reparto de bendiciones, auras y sellos de paladín. Compatible con PallyPower. |
+| [**RaiderPoints**](https://github.com/kiljaiden/RaiderPoints) | Puntos automáticos por jefes de banda y mazmorra, con 13 rangos, ranking, medallas y sincronización entre jugadores. |
+
+### 💎 Botín y equipo
+
+| Addon | Qué hace |
+|---|---|
+| [**Arsenal BiS**](https://github.com/kiljaiden/ArsenalBiS) | Tu equipo ideal por clase, especialización y fase: qué llevas, qué te falta y dónde cae. |
+| [**Casa de Subastas**](https://github.com/kiljaiden/CasaDeSubastas) | Casa de subastas moderna, con categorías, filtros, favoritos, escaneo completo y precios propios. |
+
+### 🏰 Comunidad y hermandad
+
+| Addon | Qué hace |
+|---|---|
+| [**Wargames Suite**](https://github.com/kiljaiden/WargamesSuite) | El Cuartel de la Comunidad Wargames: red de jugadores, tablón, agenda, reclutamiento, torneos, GearScore y colecciones. |
+| [**Wargames Buscador de Bandas**](https://github.com/kiljaiden/WargamesBuscadorBandas) | Lee los anuncios de banda del chat, te dice si encajas, avisa y sigue tus solicitudes. |
+| [**Wargames Reglas**](https://github.com/kiljaiden/WargamesReglas) | Guarda las reglas de tu banda y lánzalas con un botón, con ventana «He leído y acepto». |
+
+### 🗺️ Mundo y misiones
+
+| Addon | Qué hace |
+|---|---|
+| [**Campañas de Guerra**](https://github.com/kiljaiden/Campanasdeguerrra) | JcJ en mundo abierto: 58 frentes, minieventos, misterio semanal, arsenal y rastreo de campos de batalla. |
+| [**Guías Wargames**](https://github.com/kiljaiden/WargamesGuias) | Guías de profesiones, clases y reputaciones dentro, con rastreador y guías de la comunidad. |
+
+### 🛠️ Utilidades
+
+| Addon | Qué hace |
+|---|---|
+| [**Wargames Macros**](https://github.com/kiljaiden/WargamesMacros) | Editor de macros sin límite de caracteres. Comparte macros y mira los de tus otros personajes. |
+| [**Wargames Colores**](https://github.com/kiljaiden/WargamesColores) | Selector de color ampliado para WoW: RGBA, HSB, hexadecimal, favoritos, recientes y muestras de clase y facción. |
+
+**Próximamente:** Pathwatch Raid Tools, Pathwatch Boss Loot, Raid Roll Remix, Registro de Hermandad, Eternal Reapers, El Tártaro Suite, Reapers Aniversario, Pathwatch Quester, Pathwatch Media, Pathwatch Traductor, Pathwatch Addon Control Panel.
 
 ## 🌐 Aplicaciones web
 
@@ -35,10 +76,20 @@
 
 ## 🎬 Historias de Azeroth
 
-Videos ilustrados de menos de 10 minutos. No necesitas haber jugado para entenderlos.
+Lore de Warcraft en videos ilustrados de menos de 10 minutos. No necesitas haber jugado para entenderlos. **Estrenos los viernes**, con tres Shorts antes de cada historia.
 
-- [Los Dioses Antiguos: por qué los titanes no pudieron matarlos](https://youtu.be/GgVhGKtzexM)
-- [Sargeras: por qué el mejor titán quiso destruirlo todo](https://youtu.be/7RaPvq7QSME)
+| Estreno | Historia |
+|---|---|
+| 1 de enero | Los Dioses Antiguos |
+| 8 de enero | Sargeras |
+| 15 de enero | Arthas |
+| 22 de enero | Illidan |
+| 29 de enero | Sylvanas |
+| 5 de febrero | Galakrond |
+| 12 de febrero | Medivh y Garona |
+| 19 de febrero | La Puerta de Cólera |
+
+[Suscríbete a Comunidad Wargames](https://www.youtube.com/@Comunidad-Wargames) para no perderte ninguna.
 
 ## 🧰 Con qué trabajo
 
