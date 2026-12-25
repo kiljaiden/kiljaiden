@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  También me conocen como <b>Jaiden</b>, <b>Zarathox</b>, <b>Don Arequipa</b> y <b>MiniJaiden</b>.
+</p>
+
+<p align="center">
   <a href="https://www.youtube.com/@Comunidad-Wargames"><img src="https://img.shields.io/badge/YouTube-Comunidad_Wargames-C4161C?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://kiljaiden.github.io/wargames-web/"><img src="https://img.shields.io/badge/ONDA-Abrir-1F6FEB?style=for-the-badge" alt="ONDA"></a>
   <a href="https://kiljaiden.github.io/ArchivoCero/"><img src="https://img.shields.io/badge/Archivo_Cero-Jugar-2EA043?style=for-the-badge" alt="Archivo Cero"></a>
