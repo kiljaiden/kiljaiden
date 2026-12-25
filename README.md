@@ -16,14 +16,14 @@
 <p align="center">
   <a href="https://www.youtube.com/@Comunidad-Wargames"><img src="https://img.shields.io/badge/YouTube-Comunidad_Wargames-C4161C?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://kiljaiden.github.io/wargames-web/"><img src="https://img.shields.io/badge/ONDA-Abrir-1F6FEB?style=for-the-badge" alt="ONDA"></a>
-  <a href="https://kiljaiden.github.io/wargames-web/index2"><img src="https://img.shields.io/badge/Cinema_Wargames-Abrir-1F6FEB?style=for-the-badge" alt="Cinema Wargames"></a>
+  <a href="https://kiljaiden.github.io/wargames-web/index2"><img src="https://img.shields.io/badge/Wargames_Live-Abrir-1F6FEB?style=for-the-badge" alt="Wargames Live"></a>
   <a href="https://kiljaiden.github.io/wargames-web/index3"><img src="https://img.shields.io/badge/Radio_Azeroth-Abrir-1F6FEB?style=for-the-badge" alt="Radio Azeroth"></a>
   <a href="https://kiljaiden.github.io/ArchivoCero/"><img src="https://img.shields.io/badge/Archivo_Cero-Jugar-2EA043?style=for-the-badge" alt="Archivo Cero"></a>
 </p>
 
 ## 🗡️ Addons para WoW 3.3.5a
 
-23 addons en español. Cada página explica sus funciones, comandos y licencia. **Las descargas se irán publicando pronto.**
+24 addons en español. Cada página explica sus funciones, comandos y licencia. **Las descargas se irán publicando pronto.**
 
 ### ⚔️ Banda y combate
 
@@ -54,6 +54,7 @@
 | [**Wargames Suite**](https://github.com/kiljaiden/WargamesSuite) | El Cuartel de la Comunidad Wargames: red de jugadores, tablón, agenda, reclutamiento, torneos, GearScore y colecciones. |
 | [**Wargames Buscador de Bandas**](https://github.com/kiljaiden/WargamesBuscadorBandas) | Lee los anuncios de banda del chat, te dice si encajas, avisa y sigue tus solicitudes. |
 | [**Wargames Reglas**](https://github.com/kiljaiden/WargamesReglas) | Guarda las reglas de tu banda y lánzalas con un botón, con ventana «He leído y acepto». |
+| [**Registro de Hermandad**](https://github.com/kiljaiden/RegistroDeHermandad) | Gestión de hermandad con Guild Points: bandas, subastas, eventos, tienda, miembros y reclutamiento. |
 
 ### 🗺️ Mundo y misiones
 
@@ -73,7 +74,7 @@
 | [**Pathwatch Traductor**](https://github.com/kiljaiden/PathwatchTraductor) | Traduce el chat de WoW al español sin internet: inglés, portugués, francés, alemán, italiano y ruso. De 1.12 a Retail. |
 | [**Pathwatch Addon Control Panel**](https://github.com/kiljaiden/PathwatchAddonControlPanel) | Gestor de addons dentro del juego: conjuntos, dependencias, rendimiento y buscador del addon culpable. De 1.12 a Retail. |
 
-**Próximamente:** Raid Roll Remix, Registro de Hermandad, Eternal Reapers, El Tártaro Suite, Reapers Aniversario.
+**Próximamente:** Raid Roll Remix, Eternal Reapers, El Tártaro Suite, Reapers Aniversario.
 
 ## 🌐 Aplicaciones web
 
@@ -81,7 +82,7 @@
 |---|---|
 | [**Archivo Cero**](https://github.com/kiljaiden/ArchivoCero) | Juego de investigación para aprender álgebra: 6 áreas, 30 casos y pistas cuando te equivocas. |
 | [**ONDA**](https://kiljaiden.github.io/wargames-web/) | Sala para ver videos en grupo: el anfitrión controla la reproducción y todos aparecen en cámara. |
-| [**Cinema Wargames**](https://kiljaiden.github.io/wargames-web/index2) | Cine en grupo con los videos de tu PC: salas con código, conversión de formatos, subtítulos y chat. |
+| [**Wargames Live**](https://kiljaiden.github.io/wargames-web/index2) | Transmite los videos de tu PC a tus amigos: salas con código, conversión de formatos, subtítulos, encuestas y chat en vivo. |
 | [**Radio Azeroth**](https://kiljaiden.github.io/wargames-web/index3) | Tu propia radio en vivo: cabina de DJ, mezclador, peticiones de los oyentes y chat. |
 
 ## 🎬 Historias de Azeroth
