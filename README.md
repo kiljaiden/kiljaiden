@@ -23,7 +23,7 @@
 
 ## 🗡️ Addons para WoW 3.3.5a
 
-28 addons en español. Cada página explica sus funciones, comandos y licencia. **Descárgalos desde la sección Releases de cada uno.** Centinela Suite llegará pronto.
+28 addons en español. Cada página explica sus funciones, comandos y licencia. **Descárgalos desde la sección Releases de cada uno.**
 
 ### ⚔️ Banda y combate
 
