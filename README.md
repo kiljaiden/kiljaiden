@@ -23,7 +23,7 @@
 
 ## 🗡️ Addons para WoW 3.3.5a
 
-28 addons en español. Cada página explica sus funciones, comandos y licencia. **Descárgalos desde la sección Releases de cada uno.**
+30 addons en español. Cada página explica sus funciones, comandos y licencia. **Descárgalos desde la sección Releases de cada uno, o instálalos con [Wargames Launcher](https://github.com/kiljaiden/WargamesLauncher).**
 
 ### ⚔️ Banda y combate
 
@@ -36,6 +36,7 @@
 | [**Wargames Rotation Helper**](https://github.com/kiljaiden/WargamesRotationHelper) | Te aconseja el siguiente hechizo en todas las clases, con alertas de activación y editor de rotaciones. |
 | [**Wargames Cooldown Manager**](https://github.com/kiljaiden/WargamesCooldownManager) | Gestor de reutilizaciones: habilidades, beneficios, procs y objetos en un bloque con skins. |
 | [**Wargames Pally Power**](https://github.com/kiljaiden/WargamesPallyPower) | Reparto de bendiciones, auras y sellos de paladín. Compatible con PallyPower. |
+| [**WG Auras**](https://github.com/kiljaiden/WGAuras) | Auras, barras, iconos y alertas a tu medida. Importa textos de WeakAuras. Plantillas, simulador y cuatro temas. |
 | [**Pathwatch Raid Tools**](https://github.com/kiljaiden/PathwatchRaidTools) | Herramientas de banda con medidor de amenaza, planes de jefe, estado de la banda, botín y rutas. |
 | [**RaiderPoints**](https://github.com/kiljaiden/RaiderPoints) | Puntos automáticos por jefes de banda y mazmorra, con 13 rangos, ranking, medallas y sincronización entre jugadores. |
 
@@ -46,6 +47,7 @@
 | [**Arsenal BiS**](https://github.com/kiljaiden/ArsenalBiS) | Tu equipo ideal por clase, especialización y fase: qué llevas, qué te falta y dónde cae. |
 | [**Casa de Subastas**](https://github.com/kiljaiden/CasaDeSubastas) | Casa de subastas moderna, con categorías, filtros, favoritos, escaneo completo y precios propios. |
 | [**Pathwatch Boss Loot**](https://github.com/kiljaiden/PathwatchBossLoot) | Diario de botín de jefes: 82 instancias, mapa con jefes, filtros, lista de deseos y modelos 3D. |
+| [**Wargames Leyendas**](https://github.com/kiljaiden/WargamesLeyendas) | Guía de las armas legendarias dentro del juego: cada paso, ayuda en combate, plan de la semana y quién las busca. |
 | [**Raid Roll Remix**](https://github.com/kiljaiden/RaidRollRemix) | Reparto de botín: dados, reservas, GDKP y consejo, con fallos automáticos. De Crok y Don Arequipa. |
 
 ### 🏰 Comunidad y hermandad
@@ -65,7 +67,7 @@
 | Addon | Qué hace |
 |---|---|
 | [**Campañas de Guerra**](https://github.com/kiljaiden/Campanasdeguerrra) | JcJ en mundo abierto: 58 frentes, minieventos, misterio semanal, arsenal y rastreo de campos de batalla. |
-| [**Guías Wargames**](https://github.com/kiljaiden/WargamesGuias) | Guías de profesiones, clases y reputaciones dentro, con rastreador y guías de la comunidad. |
+| [**Guías Wargames**](https://github.com/kiljaiden/WargamesGuias) | Guías de profesiones, clases y reputaciones dentro del juego, con rastreador y guías de la comunidad. |
 | [**Pathwatch Quester**](https://github.com/kiljaiden/PathwatchQuester) | Ayudante de misiones: iconos en el mapa, flecha, rastreador y diario por zonas, con base de datos en español. |
 
 ### 🛠️ Utilidades
@@ -77,6 +79,13 @@
 | [**Pathwatch Media**](https://github.com/kiljaiden/PathwatchMedia) | Estudio de sonido e imagen para tus addons: letras, barras, fondos, bordes, alertas y voces en español. |
 | [**Pathwatch Traductor**](https://github.com/kiljaiden/PathwatchTraductor) | Traduce el chat de WoW al español sin internet: inglés, portugués, francés, alemán, italiano y ruso. De 1.12 a Retail. |
 | [**Pathwatch Addon Control Panel**](https://github.com/kiljaiden/PathwatchAddonControlPanel) | Gestor de addons dentro del juego: conjuntos, dependencias, rendimiento y buscador del addon culpable. De 1.12 a Retail. |
+
+## 💻 Programas para Windows
+
+| Programa | Qué hace |
+|---|---|
+| [**Wargames Launcher**](https://github.com/kiljaiden/WargamesLauncher) | Launcher de la Comunidad Wargames para Windows: instala y actualiza nuestros addons de WoW 3.3.5a y abre tu juego. |
+| [**Crisol**](https://github.com/kiljaiden/Crisol) | Prueba la interfaz y los addons de World of Warcraft 3.3.5a sin abrir el juego: jefes, combate, clases y equipo. |
 
 ## 🌐 Aplicaciones web
 
